@@ -15,8 +15,21 @@ Depending on the call, the following headers are used:
 
 There also appears to be two versions of the API, those being 1 & 2.
 
-### USER
-### USER
+### Activities
+
+```
+POST v2/activities
+```
+
+### Authentication
+
+```
+POST auth/local/login
+POST auth/local/refresh_tokens
+POST auth/local/signup
+```
+
+### User
 
 ```
 POST auth/local/checkEmail
