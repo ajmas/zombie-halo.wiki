@@ -6,6 +6,8 @@ According to the APK, there are three servers in use:
 
 It does also make use of Strava, but that is considered out of scope for this page.
 
+Any attempt to implement a compatible API server will be limited to use to devices using a proxy connection or on a local network, where DNS entries can be redefined.
+
 ## API Server
 
 ## Valhalla API Server
