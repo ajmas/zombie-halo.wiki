@@ -1,0 +1,63 @@
+According to the APK, there are three servers in use:
+
+ - https://api.smarthalo.bike/ - API Server
+ - https://valhalla.smarthalo.bike/valhalla/ - For navigation (per a [Reddit thread](https://www.reddit.com/r/SmartHalo/comments/qurnwm/its_officially_over/))
+ - https://mobile.smarthalo.bike/ - For the presentation
+
+It does also make use of Strava, but that is considered out of scope for this page.
+
+## API Server
+
+Depending on the call, the following headers are used:
+
+ - x-access-token
+ - x-consumer-token
+
+There also appears to be two versions of the API, those being 1 & 2.
+
+### USER
+### USER
+
+```
+POST auth/local/checkEmail
+POST auth/forgot
+GET api/v1/users/whoami
+POST api/v1/users/sendConfirm
+PUT api/v1/users/update
+```
+
+### Rides
+
+```
+DELETE api/v2/rides/{ride_id}
+GET /v2/users/me/rides/{ride_id}
+GET api/v1/users/rides
+PATCH /v2/users/me/rides/{ride_id}
+POST api/v1/users/rides/sync
+```
+
+### Device Configs
+
+```
+PUT api/v2/users/{userId}/configs
+DELETE api/v2/users/{userId}/configs
+GET api/v2/users/{userId}/configs
+```
+
+### Favourites
+
+```
+POST api/v2/users/{userId}/favourites
+GET api/v2/users/{userId}/favourites
+DELETE api/v2/users/{userId}/favourites
+ - Note: FormUrlEncoded
+```
+
+### Firmware
+
+```
+# Get latest firmware info
+GET v2/dfu
+```
+
+## Valhalla API Server
