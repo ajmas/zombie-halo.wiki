@@ -8,6 +8,8 @@ It does also make use of Strava, but that is considered out of scope for this pa
 
 ## API Server
 
+## Valhalla API Server
+
 Depending on the call, the following headers are used:
 
  - x-access-token
@@ -72,5 +74,3 @@ DELETE api/v2/users/{userId}/favourites
 # Get latest firmware info
 GET v2/dfu
 ```
-
-## Valhalla API Server
