@@ -10,12 +10,16 @@ It does also make use of Strava, but that is considered out of scope for this pa
 
 ## Valhalla API Server
 
+*Still need to fill out the request & response structures*
+
 Depending on the call, the following headers are used:
 
  - x-access-token
  - x-consumer-token
 
 There also appears to be two versions of the API, those being 1 & 2.
+
+For the most part requests and responses are REST based, using JSON.
 
 ### Activities
 
