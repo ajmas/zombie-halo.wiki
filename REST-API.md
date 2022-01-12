@@ -1,3 +1,5 @@
+**See the following repo for more complete documentation: https://github.com/aolde/smarthalo-api**
+
 According to the APK, there are three servers in use:
 
  - https://api.smarthalo.bike/ - API Server
